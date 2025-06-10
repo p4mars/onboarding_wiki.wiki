@@ -1,6 +1,6 @@
 # Miscellaneous
 ## Personal Profile
-You can follow the instructions [here](https://intranet.tudelft.nl/en/group/guest/-/update-your-personal-profile) to edit your personal profile for the department website.\\
+You can follow the instructions [here](https://intranet.tudelft.nl/en/group/guest/-/update-your-personal-profile) to edit your personal profile for the department website.
 
 ## Campus Tour
 [Guided tours on the campus](https://intranet.tudelft.nl/-/guided-tours-and-backstage-tours) are provided either virtually or in-person.

@@ -1,6 +1,6 @@
 # Useful Tools
 ## Personal Webpage Template
-If you do not have a personal webpage, it is a good time for you to build one before your journey with us. You may find this \href{https://academicpages.github.io/}{template} helpful. Of course, you can use other interesting templates as well.
+If you do not have a personal webpage, it is a good time for you to build one before your journey with us. You may find this [template](https://academicpages.github.io/) helpful. Of course, you can use other interesting templates as well.
 
 ## Junior Ressearch Grants Application
 %TODO Sheryl

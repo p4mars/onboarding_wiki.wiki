@@ -6,6 +6,7 @@ You can use it as your checklist and reference during the first few months. The 
 2. [Your First Days in Delft](First_Days)
 3. [Work as a Team](Teamwork)
 4. [Useful Tools and Resources](Tools_and_Resources)
+5. [Miscellaneous](Misc)
  
 
 In addition to these informative sources, you are always welcome to talk to other colleagues. We are open-minded and happy to help. Your primary contacts are:
